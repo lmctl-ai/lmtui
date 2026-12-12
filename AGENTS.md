@@ -2,6 +2,13 @@
 
 tuiauto runs an interactive terminal program, shows what is on its screen, and types into it, from a script or an AI agent, without touching the desktop, keyboard or mouse. This repository holds only the public documentation and release notes. The source code is not published here (README.md).
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/tuiauto
+# No main relationships documented in this repository.
+```
+
 ## Layout
 
 - `README.md`: install instructions, platform table, quick start and the command table.
