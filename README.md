@@ -1,11 +1,19 @@
-# tuiauto
+# lmtui (formerly tuiauto)
 
 Run an interactive terminal program, see what is on its screen, and type into it,
 from a script or an AI agent. It does not touch your desktop, keyboard or mouse, so
 you can keep working while it runs.
 
-This repository holds the documentation and the release builds. The source code is
-not published here.
+- **Closed source.** This repository holds the documentation and the release builds
+  only; the source code is not published.
+- **Free preview.** Public use is free while lmtui is in preview.
+- **Releases:** <https://github.com/lmctl-ai/lmtui/releases> (the latest:
+  <https://github.com/lmctl-ai/lmtui/releases/latest>).
+
+tuiauto is now called lmtui. The old names keep working: this repository was
+`lmctl-ai/tuiauto` and GitHub redirects every old link, release downloads included;
+each release has every archive under both names (`lmtui-*` and `tuiauto-*`); and the
+program and its commands are still `tuiauto` for now.
 
 ## Install
 
@@ -16,24 +24,25 @@ $ lmctl install tuiauto
 ```
 
 Or download the archive for your platform from the
-[latest release](https://github.com/lmctl-ai/tuiauto/releases/latest), check it
+[latest release](https://github.com/lmctl-ai/lmtui/releases/latest), check it
 against `SHA256SUMS`, and put the `tuiauto` binary on your `PATH`.
 
 | Platform | Archive | Needs |
 |---|---|---|
-| Linux x64 | `tuiauto-linux-x64.tar.gz` | glibc 2.28 or newer (RHEL 8/9, Ubuntu 20.04+, Debian 10+) |
-| Linux arm64 | `tuiauto-linux-arm64.tar.gz` | glibc 2.28 or newer |
-| macOS arm64 (Apple silicon) | `tuiauto-darwin-arm64.tar.gz` | |
-| Windows x64 | `tuiauto-windows-x64.zip` | Windows 10 or later |
+| Linux x64 | `lmtui-linux-x64.tar.gz` | glibc 2.28 or newer (RHEL 8/9, Ubuntu 20.04+, Debian 10+) |
+| Linux arm64 | `lmtui-linux-arm64.tar.gz` | glibc 2.28 or newer |
+| macOS arm64 (Apple silicon) | `lmtui-darwin-arm64.tar.gz` | |
+| Windows x64 | `lmtui-windows-x64.zip` | Windows 10 or later |
 
-Each release also carries the same archives under versioned names, such as
-`tuiauto-v0.1.4-linux-x64.tar.gz`. The Linux builds have no other dependencies.
+The same archives are there under the old names (`tuiauto-linux-x64.tar.gz`, ...)
+and under versioned names, such as `lmtui-v0.2.5-linux-x64.tar.gz` and
+`tuiauto-v0.2.5-linux-x64.tar.gz`. The Linux builds have no other dependencies.
 
 ```console
-$ curl -LO https://github.com/lmctl-ai/tuiauto/releases/latest/download/tuiauto-linux-x64.tar.gz
-$ curl -LO https://github.com/lmctl-ai/tuiauto/releases/latest/download/SHA256SUMS
+$ curl -LO https://github.com/lmctl-ai/lmtui/releases/latest/download/lmtui-linux-x64.tar.gz
+$ curl -LO https://github.com/lmctl-ai/lmtui/releases/latest/download/SHA256SUMS
 $ sha256sum --ignore-missing -c SHA256SUMS
-$ tar xzf tuiauto-linux-x64.tar.gz && ./tuiauto version
+$ tar xzf lmtui-linux-x64.tar.gz && ./tuiauto version
 ```
 
 ## Quick start
@@ -105,7 +114,8 @@ Settings: `TUIAUTO_STATE_DIR` changes where tuiauto keeps its files, and
 
 ## Graphical apps
 
-For graphical apps on Windows, see guiauto (`lmctl install guiauto`).
+For graphical apps on Windows, see [lmgui](https://github.com/lmctl-ai/lmgui), formerly guiauto
+(`lmctl install guiauto`).
 
 ## License
 
