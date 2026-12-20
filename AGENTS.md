@@ -1,11 +1,11 @@
 # AGENTS.md
 
-tuiauto runs an interactive terminal program, shows what is on its screen, and types into it, from a script or an AI agent, without touching the desktop, keyboard or mouse. This repository holds only the public documentation and release notes. The source code is not published here (README.md).
+lmtui (formerly tuiauto) runs an interactive terminal program, shows what is on its screen, and types into it, from a script or an AI agent, without touching the desktop, keyboard or mouse. This repository holds only the public documentation and release notes. Closed source: the source code is not published here; public use is a free preview (README.md). The old names (tuiauto, lmctl-ai/tuiauto, tuiauto-* assets) keep working until the owner retires them: do not remove them from the README.
 
 ## Relationships
 
 ```repo-map
-repo: lmctl-ai/tuiauto
+repo: lmctl-ai/lmtui
 # No main relationships documented in this repository.
 ```
 
