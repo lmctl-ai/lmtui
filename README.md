@@ -4,9 +4,8 @@ Run an interactive terminal program, see what is on its screen, and type into it
 from a script or an AI agent. It does not touch your desktop, keyboard or mouse, so
 you can keep working while it runs.
 
-- **Closed source.** This repository holds the documentation and the release builds
-  only; the source code is not published.
-- **Free preview.** Public use is free while lmtui is in preview.
+- **Proprietary, free preview; see [LICENSE](LICENSE).** Closed source: this
+  repository holds the documentation and the release builds only.
 - **Releases:** <https://github.com/lmctl-ai/lmtui/releases> (the latest:
   <https://github.com/lmctl-ai/lmtui/releases/latest>).
 
@@ -119,5 +118,7 @@ For graphical apps on Windows, see [lmgui](https://github.com/lmctl-ai/lmgui), f
 
 ## License
 
-MIT (see [LICENSE](LICENSE)). The embedded Terminus Font glyphs are under the SIL
-Open Font License 1.1 (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+Proprietary, free preview; see [LICENSE](LICENSE). The binaries bundle third-party
+components under their own licenses (Terminus Font glyphs, SIL Open Font License 1.1;
+Microsoft ConPTY in the Windows zip, MIT); see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

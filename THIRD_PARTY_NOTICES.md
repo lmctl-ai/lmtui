@@ -99,3 +99,10 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
+
+## Microsoft ConPTY (Windows zip only)
+
+`conpty\conpty.dll` and `conpty\x64\OpenConsole.exe` in the Windows release zip are
+Microsoft.Windows.Console.ConPTY 1.25.261109001 from NuGet, built from https://github.com/microsoft/terminal,
+shipped unchanged. MIT License, Copyright (c) Microsoft Corporation; the full text is in
+`conpty\LICENSE-ConPTY.txt` in the zip.

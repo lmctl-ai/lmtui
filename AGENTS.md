@@ -12,8 +12,8 @@ repo: lmctl-ai/lmtui
 ## Layout
 
 - `README.md`: install instructions, platform table, quick start and the command table.
-- `THIRD_PARTY_NOTICES.md`: Terminus Font notice (used by `tuiauto screenshot`).
-- `LICENSE`: MIT.
+- `THIRD_PARTY_NOTICES.md`: notices of the bundled Terminus Font (used by `tuiauto screenshot`) and Microsoft ConPTY (Windows zip). They must stay.
+- `LICENSE`: the proprietary preview license (owner, 2026-12-20). Do not change it.
 
 ## Build and test
 
